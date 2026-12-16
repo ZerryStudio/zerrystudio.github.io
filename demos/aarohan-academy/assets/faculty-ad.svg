@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="fac-ad">
+  <title id="fac-ad">Illustrative Monogram for Fictional Sample Faculty A.D.</title>
+  <rect width="120" height="120" rx="60" fill="#0F223D"/>
+  <circle cx="60" cy="60" r="52" fill="none" stroke="#C59B43" stroke-width="2"/>
+  <text x="60" y="70" text-anchor="middle" fill="#FAF7F0" font-family="Georgia, serif" font-size="34" font-weight="700" letter-spacing="2">AD</text>
+</svg>

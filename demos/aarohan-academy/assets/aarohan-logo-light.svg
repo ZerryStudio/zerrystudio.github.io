@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" role="img" aria-labelledby="aa-logo-light-title">
+  <title id="aa-logo-light-title">Aarohan Academy Light Emblem and Wordmark</title>
+  <path d="M8 10 H48 V34 C48 46 28 56 28 56 C28 56 8 46 8 34 Z" fill="#183257" stroke="#C59B43" stroke-width="1.5"/>
+  <path d="M16 40 L28 19 L40 40" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21 34 H35" fill="none" stroke="#C59B43" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="28" cy="14" r="2.2" fill="#C59B43"/>
+  <text x="62" y="31" fill="#FAF7F0" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" letter-spacing="1.8">AAROHAN</text>
+  <text x="63" y="47" fill="#D4AF5A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" letter-spacing="3.6">ACADEMY</text>
+</svg>

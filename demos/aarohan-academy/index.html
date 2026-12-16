@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarohan Academy — Guided Coaching &amp; Academic Foundation (Demo)</title>
+  <meta name="description" content="Aarohan Academy — A fictional Indian coaching institute portfolio demonstration showcasing structured academic programmes, concept-first teaching, and WhatsApp enquiry flows." />
+  <link rel="icon" type="image/svg+xml" href="assets/aarohan-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Discreet Portfolio Demonstration Notice -->
+  <div class="demo-ribbon" role="note">
+    <div class="container">
+      <span>Portfolio Demonstration by Zerry Digital Studio · Fictional Academic Concept (No Real Admissions or Accreditation Claimed)</span>
+    </div>
+  </div>
+
+  <!-- 1. HEADER -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand-link" href="#hero" aria-label="Aarohan Academy Home">
+        <img src="assets/aarohan-logo.svg" alt="Aarohan Academy" width="196" height="48" />
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Open navigation menu"
+      >
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#courses">Programmes</a></li>
+          <li><a class="nav-link" href="#faculty">Faculty</a></li>
+          <li><a class="nav-link" href="#results">Outcomes</a></li>
+          <li><a class="nav-link" href="#methodology">Methodology</a></li>
+          <li><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn--gold nav-cta" href="#enquiry">Admissions Enquiry</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. HERO SECTION -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Academic Mentorship · Classes 9 to 12 &amp; Foundation</p>
+          <h1 id="hero-heading">Strong Foundations. Disciplined Guidance. Lasting Clarity.</h1>
+          <p class="hero-lead">
+            Aarohan Academy is designed around calm, structured classroom and guided-study support for school boards and foundation competitive tracks—focusing on conceptual understanding over rote memorisation.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--navy" href="#courses">Explore Programmes</a>
+            <a class="btn btn--outline" href="#enquiry">Enquire on WhatsApp</a>
+          </div>
+          <dl class="hero-highlights">
+            <div>
+              <dt>Batch Focus</dt>
+              <dd>Small Mentored Groups</dd>
+            </div>
+            <div>
+              <dt>Assessment</dt>
+              <dd>Weekly Written Practice</dd>
+            </div>
+            <div>
+              <dt>Communication</dt>
+              <dd>Clear Parent Updates</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="assets/hero-academic.svg"
+            alt="Architectural academic illustration representing Aarohan Academy's concept-first teaching and weekly review rhythm"
+            width="560"
+            height="440"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT THE ACADEMY -->
+    <section class="section section--ivory-alt" id="about" aria-labelledby="about-heading">
+      <div class="container about-layout">
+        <div class="about-intro">
+          <p class="eyebrow">About the Academy</p>
+          <h2 id="about-heading">A calm, structured environment where students learn how to think.</h2>
+          <div class="gold-rule" aria-hidden="true"></div>
+        </div>
+        <div class="about-text">
+          <p>
+            Designed for students across Classes 9 to 12, Aarohan Academy emphasises steady daily habits, clean handwritten notes, and regular diagnostic feedback rather than overwhelming study schedules.
+          </p>
+          <p>
+            Every subject module moves step by step—from foundational school NCERT mastery to structured problem-solving—so students build genuine confidence before board and entrance examinations.
+          </p>
+          <p class="demo-disclaimer">
+            <em>Concept Note: Aarohan Academy is a fictional portfolio demonstration created by Zerry Digital Studio. No official board affiliation, accreditation, or commercial partnership is claimed.</em>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COURSES AND PROGRAMMES -->
+    <section class="section" id="courses" aria-labelledby="courses-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Academic Programmes</p>
+            <h2 id="courses-heading">Structured courses tailored to each learning stage.</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter programmes by track">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Tracks</button>
+            <button type="button" class="filter-btn" data-filter="school" aria-pressed="false">School Boards</button>
+            <button type="button" class="filter-btn" data-filter="foundation" aria-pressed="false">Competitive Prep</button>
+          </div>
+        </div>
+
+        <div class="courses-grid" id="courses-grid">
+          <article class="course-card" data-category="school">
+            <div class="course-meta">
+              <span class="badge badge--navy">Classes 9 &amp; 10</span>
+              <span class="course-mode">Academic Foundation</span>
+            </div>
+            <h3>Secondary Foundation Batch</h3>
+            <p>
+              Core conceptual grounding in Mathematics, Science, and structured answer presentation for CBSE/State Board students.
+            </p>
+            <ul class="course-points">
+              <li>NCERT line-by-line concept clarity</li>
+              <li>Bi-weekly chapter tests with written review</li>
+              <li>Dedicated doubt-clearing desk</li>
+            </ul>
+            <a class="course-cta" href="#enquiry">Request Batch Details &rarr;</a>
+          </article>
+
+          <article class="course-card" data-category="school">
+            <div class="course-meta">
+              <span class="badge badge--navy">Classes 11 &amp; 12</span>
+              <span class="course-mode">Board Excellence</span>
+            </div>
+            <h3>Senior Secondary Science &amp; Commerce</h3>
+            <p>
+              In-depth subject mastery in Physics, Chemistry, Mathematics, Biology, or Accountancy with full-syllabus mock papers.
+            </p>
+            <ul class="course-points">
+              <li>Structured derivation and numerical drills</li>
+              <li>Board marking-scheme answer practice</li>
+              <li>Monthly parent progress summaries</li>
+            </ul>
+            <a class="course-cta" href="#enquiry">Request Batch Details &rarr;</a>
+          </article>
+
+          <article class="course-card course-card--accent" data-category="foundation">
+            <div class="course-meta">
+              <span class="badge badge--gold">Integrated Track</span>
+              <span class="course-mode">Entrance Readiness</span>
+            </div>
+            <h3>JEE / NEET Foundation &amp; Olympiad Track</h3>
+            <p>
+              Analytical problem-solving workshops paired with school topics for students preparing early for national entrance exams.
+            </p>
+            <ul class="course-points">
+              <li>Multi-concept graded practice sheets</li>
+              <li>Time-management &amp; accuracy diagnostics</li>
+              <li>Small-group faculty mentoring</li>
+            </ul>
+            <a class="course-cta" href="#enquiry">Request Batch Details &rarr;</a>
+          </article>
+
+          <article class="course-card" data-category="foundation">
+            <div class="course-meta">
+              <span class="badge badge--navy">Short Modules</span>
+              <span class="course-mode">Focused Revision</span>
+            </div>
+            <h3>Pre-Board Test Series &amp; Revision Clinics</h3>
+            <p>
+              Timed examination practice and targeted topic clinics conducted ahead of final annual and board evaluations.
+            </p>
+            <ul class="course-points">
+              <li>Evaluated full-length question papers</li>
+              <li>Individual error-analysis sheets</li>
+              <li>Exam-hall pacing guidance</li>
+            </ul>
+            <a class="course-cta" href="#enquiry">Request Batch Details &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FACULTY PROFILES -->
+    <section class="section section--navy" id="faculty" aria-labelledby="faculty-heading">
+      <div class="container">
+        <div class="section-head section-head--light">
+          <div>
+            <p class="eyebrow eyebrow--gold">Mentors &amp; Educators · Fictional Sample Profiles</p>
+            <h2 id="faculty-heading">Experienced academic leadership, presented with care.</h2>
+          </div>
+          <p class="section-sub">
+            The profiles below are <strong>fictional sample entries</strong> created to demonstrate how a coaching institute presents faculty qualifications and subject focus.
+          </p>
+        </div>
+
+        <div class="faculty-grid">
+          <article class="faculty-card">
+            <div class="faculty-header">
+              <img src="assets/faculty-rk.svg" alt="Illustrative monogram RK for fictional faculty profile" width="76" height="76" loading="lazy" />
+              <div>
+                <span class="sample-pill">Fictional Sample Profile</span>
+                <h3>Prof. Raghavendra Kulkarni</h3>
+                <p class="faculty-role">Mathematics &amp; Foundation Lead</p>
+              </div>
+            </div>
+            <p class="faculty-bio">
+              Illustrative profile: M.Sc. Mathematics (sample), focusing on visualising algebra, calculus, and Olympiad reasoning through clear step-by-step derivations.
+            </p>
+          </article>
+
+          <article class="faculty-card">
+            <div class="faculty-header">
+              <img src="assets/faculty-mi.svg" alt="Illustrative monogram MI for fictional faculty profile" width="76" height="76" loading="lazy" />
+              <div>
+                <span class="sample-pill">Fictional Sample Profile</span>
+                <h3>Dr. Meenakshi Iyer</h3>
+                <p class="faculty-role">Biology &amp; Senior Science Mentor</p>
+              </div>
+            </div>
+            <p class="faculty-bio">
+              Illustrative profile: Ph.D. Life Sciences (sample), emphasising NCERT conceptual precision, diagram mastery, and structured board-exam writing.
+            </p>
+          </article>
+
+          <article class="faculty-card">
+            <div class="faculty-header">
+              <img src="assets/faculty-ad.svg" alt="Illustrative monogram AD for fictional faculty profile" width="76" height="76" loading="lazy" />
+              <div>
+                <span class="sample-pill">Fictional Sample Profile</span>
+                <h3>Anirudh Deshmukh</h3>
+                <p class="faculty-role">Physics &amp; Problem-Solving Coach</p>
+              </div>
+            </div>
+            <p class="faculty-bio">
+              Illustrative profile: B.Tech (sample), guiding Classes 11–12 students through mechanics, electromagnetism, and systematic numerical error reduction.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. RESULTS AND ACHIEVEMENTS -->
+    <section class="section" id="results" aria-labelledby="results-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Outcomes &amp; Benchmarks · Illustrative Sample Data</p>
+            <h2 id="results-heading">Structured tracking from first diagnostic to final paper.</h2>
+          </div>
+          <p class="section-sub">
+            <strong>Notice:</strong> All figures shown here are <strong>illustrative sample placeholders</strong> demonstrating layout structure—not actual student ranks or historical institute results.
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-label">Illustrative Batch Size</span>
+            <p class="stat-value">24 Max</p>
+            <p class="stat-desc">Sample cap per classroom section to keep individual doubt review practical.</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Illustrative Weekly Tests</span>
+            <p class="stat-value">36 / Yr</p>
+            <p class="stat-desc">Sample annual cadence of topic quizzes, cumulative tests, and mock board papers.</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Illustrative Syllabus Target</span>
+            <p class="stat-value">Nov Finish</p>
+            <p class="stat-desc">Sample pacing goal leaving structured revision months before annual examinations.</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Illustrative Feedback Loop</span>
+            <p class="stat-value">Monthly</p>
+            <p class="stat-desc">Sample written attendance and test-score summary shared directly with parents.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TEACHING METHODOLOGY -->
+    <section class="section section--ivory-alt" id="methodology" aria-labelledby="method-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Teaching Methodology</p>
+            <h2 id="method-heading">A four-stage academic rhythm built for steady progress.</h2>
+          </div>
+        </div>
+
+        <ol class="method-grid">
+          <li class="method-step">
+            <span class="method-num">01</span>
+            <h3>Concept-First Lectures</h3>
+            <p>Every topic begins from core definitions and everyday intuition before introducing formulas or shortcuts.</p>
+          </li>
+          <li class="method-step">
+            <span class="method-num">02</span>
+            <h3>Graded Practice Modules</h3>
+            <p>Printed and digital worksheets progress cleanly from foundational NCERT questions to higher-order problems.</p>
+          </li>
+          <li class="method-step">
+            <span class="method-num">03</span>
+            <h3>Diagnostic Weekly Testing</h3>
+            <p>Short written evaluations highlight specific conceptual gaps early rather than waiting for final exams.</p>
+          </li>
+          <li class="method-step">
+            <span class="method-num">04</span>
+            <h3>Individual Error Notebooks</h3>
+            <p>Students maintain a guided mistake log reviewed with mentors to turn recurring slips into reliable strengths.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 8. STUDENT EXPERIENCE SECTION -->
+    <section class="section" id="experience" aria-labelledby="exp-heading">
+      <div class="container experience-layout">
+        <div class="experience-copy">
+          <p class="eyebrow">Student Experience</p>
+          <h2 id="exp-heading">What day-to-day learning feels like inside the academy model.</h2>
+          <p>
+            Rather than publishing invented quotes from fictional students, this section illustrates the practical study environment designed for students and parents.
+          </p>
+        </div>
+
+        <div class="experience-cards">
+          <article class="exp-card">
+            <h3>Distraction-Free Study Hours</h3>
+            <p>Focused 90-minute sessions with structured board notes, clear breaks, and zero rushed syllabus dumping.</p>
+          </article>
+          <article class="exp-card">
+            <h3>Respectful Doubt Support</h3>
+            <p>Students can ask basic questions openly in small groups or submit written queries after class for guided walkthroughs.</p>
+          </article>
+          <article class="exp-card">
+            <h3>Transparent Parent Communication</h3>
+            <p>Clear written attendance and test-performance summaries via message or email—keeping families informed without guesswork.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FREQUENTLY ASKED QUESTIONS -->
+    <section class="section section--ivory-alt" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <p class="eyebrow">Questions &amp; Answers</p>
+          <h2 id="faq-heading">Frequently asked questions from parents and students.</h2>
+          <p>Select any question below to read how the programme structure and enquiry workflow operate.</p>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>Which classes and boards are covered in the programmes?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <p>The demonstration structure covers Classes 9 and 10 (Foundation), Classes 11 and 12 (Board Excellence in Science and Commerce), and an integrated JEE/NEET Foundation &amp; Olympiad track aligned with CBSE and State Board syllabi.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span>How do admissions enquiries work without compulsory phone calls?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>Parents or students can send a short WhatsApp message or email with the student's current class, target subjects, and preferred batch timing. Written details and batch schedules are shared clearly without mandatory phone or video interviews.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span>How are student progress and test results shared with parents?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>Evaluated weekly test scores, attendance notes, and suggested revision areas are compiled into concise monthly written summaries sent directly to parents.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span>Is Aarohan Academy a real institute?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>No. Aarohan Academy is a fictional demonstration website built by Zerry Digital Studio to showcase how an educational institution website can look and function. All faculty profiles and sample figures are illustrative placeholders.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. WHATSAPP ENQUIRY SECTION -->
+    <section class="section section--navy" id="enquiry" aria-labelledby="enquiry-heading">
+      <div class="container enquiry-grid">
+        <div class="enquiry-copy">
+          <p class="eyebrow eyebrow--gold">Admissions &amp; Batch Enquiry</p>
+          <h2 id="enquiry-heading">Start a written enquiry on WhatsApp or email.</h2>
+          <p>
+            Share the student's current class, subjects, and preferred batch timing in writing. No compulsory phone calls, appointment bookings, or paid portals required.
+          </p>
+
+          <div class="enquiry-actions">
+            <a
+              class="btn btn--gold"
+              id="whatsapp-btn"
+              href="#enquiry"
+              aria-disabled="true"
+            >
+              Message on WhatsApp
+            </a>
+            <a
+              class="btn btn--outline-light"
+              id="email-btn"
+              href="#enquiry"
+              aria-disabled="true"
+            >
+              Send Email Enquiry
+            </a>
+          </div>
+
+          <p class="enquiry-status" id="enquiry-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <aside class="enquiry-box" aria-labelledby="checklist-heading">
+          <h3 id="checklist-heading">Quick Enquiry Message Checklist</h3>
+          <ul class="checklist">
+            <li>Student's Class &amp; School Board (e.g., Class 10 CBSE)</li>
+            <li>Programme Interested In (Foundation / Senior / Test Series)</li>
+            <li>Subjects Needed &amp; Preferred Timing (Morning / Evening)</li>
+          </ul>
+          <div class="config-preview">
+            <div><strong>WhatsApp:</strong> <span id="display-whatsapp">Placeholder — configure in js/config.js</span></div>
+            <div><strong>Email:</strong> <span id="display-email">Placeholder — configure in js/config.js</span></div>
+          </div>
+          <button type="button" class="btn btn--navy" id="copy-enquiry-btn">Copy Enquiry Format</button>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" aria-label="Back to top of Aarohan Academy">
+          <img src="assets/aarohan-logo-light.svg" alt="Aarohan Academy" width="190" height="47" loading="lazy" />
+        </a>
+        <p>
+          Portfolio demonstration website for a fictional Indian coaching institute, designed by Zerry Digital Studio using Deep Navy, Warm Ivory, and Muted Gold.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#courses">Programmes</a></li>
+          <li><a href="#faculty">Faculty</a></li>
+          <li><a href="#results">Outcomes</a></li>
+          <li><a href="#methodology">Methodology</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Programmes</h3>
+        <ul>
+          <li><a href="#courses">Secondary Foundation (9–10)</a></li>
+          <li><a href="#courses">Senior Secondary (11–12)</a></li>
+          <li><a href="#courses">JEE / NEET Foundation</a></li>
+          <li><a href="#courses">Pre-Board Test Series</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Enquiry Details</h3>
+        <ul class="footer-contact">
+          <li>WhatsApp: <span id="footer-whatsapp">[Setup pending]</span></li>
+          <li>Email: <span id="footer-email">[Setup pending]</span></li>
+          <li>Mode: Written Enquiry Only</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>Aarohan Academy (Fictional Portfolio Demo) · Designed by Zerry Digital Studio &copy; <span id="copyright-year">2026</span></p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
